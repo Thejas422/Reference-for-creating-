@@ -8,6 +8,7 @@ This repository is the research and evidence base for the mental-wellbeing / dai
 - [CBT, Journaling, Self-Help and AI Guide](research/CBT_JOURNALING_SELF_HELP_AND_AI_GUIDE.md) — introductory explanations, self-help options, AI-CBT evidence, resources and comparisons.
 - [R1 CBT Methods, Skills, Access and Progress](research/R1_CBT_METHODS_SKILLS_ACCESS.md) — method map, skill-fidelity checks, eight-week learning path, Indian access/services/apps, privacy and questionnaire guidance.
 - [Product and Evidence Overview](research/PRODUCT_AND_EVIDENCE_OVERVIEW.md) — overall product direction and related evidence.
+- [R2 Self-Understanding and Fit](research/R2_SELF_UNDERSTANDING_AND_FIT.md) — Big Five tendency poles, assessment options and licensing cautions, social comparison, person–environment fit, WOOP, Indian student context, and non-labelling design guidance.
 - [Safety and Privacy Principles](research/SAFETY_AND_PRIVACY_PRINCIPLES.md) — medical safety, data privacy and product boundaries.
 
 ## How to use this repository
