@@ -6,6 +6,7 @@ This repository is the research and evidence base for the mental-wellbeing / dai
 
 - [Comprehensive CBT Framework for College Student Support](research/COMPREHENSIVE_CBT_FRAMEWORK_FOR_COLLEGE_STUDENT_SUPPORT.md) — detailed CBT foundations, treatment families, depression, anxiety/GAD, ADHD-related support, stress, procrastination, lifestyle/routine, college examples, assessment boundaries, clinical safety and Claude product requirements.
 - [CBT, Journaling, Self-Help and AI Guide](research/CBT_JOURNALING_SELF_HELP_AND_AI_GUIDE.md) — introductory explanations, self-help options, AI-CBT evidence, resources and comparisons.
+- [R1 CBT Methods, Skills, Access and Progress](research/R1_CBT_METHODS_SKILLS_ACCESS.md) — method map, skill-fidelity checks, eight-week learning path, Indian access/services/apps, privacy and questionnaire guidance.
 - [Product and Evidence Overview](research/PRODUCT_AND_EVIDENCE_OVERVIEW.md) — overall product direction and related evidence.
 - [Safety and Privacy Principles](research/SAFETY_AND_PRIVACY_PRINCIPLES.md) — medical safety, data privacy and product boundaries.
 
